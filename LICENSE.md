@@ -9,7 +9,7 @@ it under **one** of these licenses:
    study, hobby and other use that is not commercial.
 2. **Trial for an organization: free for less than 32 days.** The WAYWO Trial License 1.0, below.
 3. **Use by an organization, and work for a client: paid.** A commercial license from WAYWO Ltd.
-   See <http://www.waywo.co.uk>. Public bodies, schools and charities need this license too.
+   See <https://waywo.co.uk/d365fo-er/licence/>. Public bodies, schools and charities need this license too.
 
 The two free licenses let you use the software. They do not let you share it or change it.
 

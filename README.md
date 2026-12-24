@@ -223,7 +223,7 @@ Copyright (c) 2026 WAYWO Ltd.
 |---|---|
 | Personal use: an individual, for study or hobby | Free |
 | Trial for an organization, less than 32 days | Free |
-| Use by an organization (companies, public bodies, schools, charities), or work for a client | Paid. See [www.waywo.co.uk](http://www.waywo.co.uk) |
+| Use by an organization (companies, public bodies, schools, charities), or work for a client | Paid. [Ask for a quote](https://waywo.co.uk/d365fo-er/licence/) |
 
 [LICENSE.md](LICENSE.md) has the terms. The free licenses do not let you share or change the tool.
 The files that you make with the tool are yours. The Claude plugin and the example are under the

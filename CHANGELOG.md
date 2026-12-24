@@ -6,6 +6,13 @@ and the project uses [semantic versioning](https://semver.org/).
 
 ## Unreleased
 
+## [0.10.1] - 2026-12-24
+
+### Changed
+
+- `version`, the README and the license point to the page about paid licenses:
+  <https://waywo.co.uk/d365fo-er/licence/>.
+
 ## [0.10.0] - 2026-12-23
 
 ### Added
@@ -288,6 +295,7 @@ The first release on NuGet.
 - Word content controls allow carriage returns, so multi-line values such as addresses
   keep their lines.
 
+[0.10.1]: https://www.nuget.org/packages/d365fo-er-cli/0.10.1
 [0.10.0]: https://www.nuget.org/packages/d365fo-er-cli/0.10.0
 [0.9.0]: https://www.nuget.org/packages/d365fo-er-cli/0.9.0
 [0.8.0]: https://www.nuget.org/packages/d365fo-er-cli/0.8.0
