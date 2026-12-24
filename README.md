@@ -21,7 +21,7 @@ people to review and hard for AI agents to read or edit safely.
 - **Writable:** generate new configurations from short JSON specs, so nobody hand-edits ER XML.
 - **Agent-friendly:** every command returns a stable JSON envelope, so tools such as GitHub Copilot, Claude Code and Copilot Studio (via MCP) can drive it.
 
-It is a sister project of [d365fo-cli](https://github.com/dynamics365ninja/d365fo-cli),
+It uses the [d365fo-cli](https://github.com/dynamics365ninja/d365fo-cli),
 which does the same job for X++ and AOT metadata, and it follows the same project shape.
 
 ## How it works
@@ -226,8 +226,7 @@ Copyright (c) 2026 WAYWO Ltd.
 | Use by an organization (companies, public bodies, schools, charities), or work for a client | Paid. See [www.waywo.co.uk](http://www.waywo.co.uk) |
 
 [LICENSE.md](LICENSE.md) has the terms. The free licenses do not let you share or change the tool.
-The files that you make with the tool are yours. Versions
-0.2.0 to 0.9.0 were published under the MIT License. The Claude plugin and the example are under the
+The files that you make with the tool are yours. The Claude plugin and the example are under the
 MIT License. [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) lists the libraries in the package.
 
 ## Disclaimer

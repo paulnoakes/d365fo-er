@@ -34,7 +34,7 @@ and the project uses [semantic versioning](https://semver.org/).
 - **License:** from this version, `d365fo-er-cli` is free for personal use and for a trial of less
   than 32 days, and use by an organization needs a paid license from WAYWO Ltd ([LICENSE.md](LICENSE.md)).
   The free licenses do not let you share or change the tool.
-  Versions 0.2.0 to 0.9.0 stay under the MIT License. The Claude plugin stays under the MIT License.
+  The Claude plugin stays under the MIT License.
 - The plugin and the documentation for users are in a new repository, `paulnoakes/d365fo-er`. Install the
   plugin from there.
 - `version` shows the license.

@@ -16,8 +16,7 @@ The two free licenses let you use the software. They do not let you share it or 
 The licenses are for the software. WAYWO Ltd claims no rights in the ER configurations,
 templates and other files that you make with it.
 
-Versions 0.2.0 to 0.9.0 were published under the MIT License, and stay under it. The Claude
-plugin (`plugin/`) and the example (`EXAMPLE.md`, `examples/`) are under the MIT License: see
+The Claude plugin (`plugin/`) and the example (`EXAMPLE.md`, `examples/`) are under the MIT License: see
 `plugin/LICENSE`. Libraries of others that are in the package have their own licenses: see
 `THIRD-PARTY-NOTICES.md`.
 
