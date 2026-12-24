@@ -111,6 +111,7 @@ what to do.
 | `d365fo-er show <id\|name> [--version <n>]` | Show one configuration: its versions in the index, its parent chain, the configurations derived from it, and its components, with each data model, format and base resolved to the configuration and file that holds it. |
 | `d365fo-er find <field\|element\|datasource\|formula\|function> [text] [--kind <kind>] [--in <id\|name>] [--limit <n>]` | Search inside the newest version of each indexed configuration: model fields, format elements (with their path), data sources (by table, class or enum), formulas, and formula functions with the shortest example. |
 | `d365fo-er doctor` | Check the setup: this CLI, d365fo-cli (installed, its version, and `d365fo doctor`), and the configuration index. |
+| `d365fo-er skills install <folder> --for claude\|copilot\|codex\|all [--personal on\|off] [--dry-run on\|off] [--force on\|off]` | Write the skills for an AI agent into a project, or with `--personal on` into your user profile. |
 | `d365fo-er version` | Show the CLI version and license. |
 | `d365fo-er help` | Show the commands. |
 
@@ -184,11 +185,31 @@ and `--out` wins over both for one command. With none of them, the output folder
 current folder. `d365fo-er doctor` shows the folder and where it comes from in its
 `output` check.
 
-## Use with Claude Code
+## Use with an AI agent
 
-There is a Claude Code plugin for the CLI. The plugin adds the `d365fo-er` skill,
-which tells Claude when to use the CLI, which commands to run and which rules apply
-(for example: never hand-edit ER XML).
+The CLI comes with skills: texts that tell an AI agent when to use the CLI, which commands to run and
+which rules apply (for example: never hand-edit ER XML). They work with Claude Code, GitHub Copilot and
+Codex. Install the CLI as shown above, then the skills:
+
+```sh
+d365fo-er skills install C:\Projects\Contoso --for copilot    # or claude, codex, all
+d365fo-er skills install --personal on --for copilot          # for all your projects
+```
+
+| Agent | In a project | In your user profile |
+|---|---|---|
+| Claude Code | `.claude/skills` | `~/.claude/skills` |
+| GitHub Copilot | `.github/skills` | `~/.copilot/skills` |
+| Codex | `.agents/skills` | `~/.agents/skills` |
+
+- Start a new session of the agent after the install. Run the command again after each update of the CLI.
+- A file that you changed stays: the command stops with `FILE_EXISTS`, unless you use `--force on`.
+- **Copilot in Visual Studio:** give the folder of the solution, and use agent mode. If Copilot does not
+  find the skills there, use `--personal on`.
+- Install the skills of [d365fo-cli](https://github.com/dynamics365ninja/d365fo-cli) as well: the
+  `d365fo-er` skill hands AOT questions (tables, classes, enums, X++) to the `d365fo-cli` skill.
+
+**Claude Code** can also get the skills as a plugin. Use the plugin or `skills install`, not both:
 
 ```
 /plugin install d365fo-er --marketplace paulnoakes/d365fo-er
@@ -201,14 +222,9 @@ On older versions of Claude Code, add the marketplace first:
 /plugin install d365fo-er@d365fo-er
 ```
 
-The plugin contains the skill only. Install the CLI as shown above, so that `d365fo-er`
-is on your PATH. Claude runs it through its shell tool and reads the JSON output.
-Install the d365fo-cli skills as well: the `d365fo-er` skill hands AOT questions (tables,
-classes, enums, X++) to the `d365fo-cli` skill.
-
-The plugin is in [`plugin/`](plugin). The entry skill,
-[`plugin/skills/d365fo-er/SKILL.md`](plugin/skills/d365fo-er/SKILL.md), has the setup,
-the rules and the command table, and routes to the topic skills in `plugin/skills/`.
+The skills are in [`plugin/skills/`](plugin/skills). The entry skill,
+[`d365fo-er`](plugin/skills/d365fo-er/SKILL.md), has the setup, the rules and the command table, and
+routes to the topic skills. Any other agent that can run commands can use them too: point it at the entry skill.
 
 ## Questions and problems
 

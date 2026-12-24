@@ -6,6 +6,18 @@ and the project uses [semantic versioning](https://semver.org/).
 
 ## Unreleased
 
+## [0.11.0] - 2026-12-24
+
+### Added
+
+- `skills install` writes the skills for Claude Code, GitHub Copilot or Codex into a project, or into
+  your user profile (`--personal on`).
+- `--help` after a command shows that command (`d365fo-er modify --help`).
+
+### Changed
+
+- The skills are for any AI agent, not only for Claude.
+
 ## [0.10.1] - 2026-12-24
 
 ### Changed
@@ -295,6 +307,7 @@ The first release on NuGet.
 - Word content controls allow carriage returns, so multi-line values such as addresses
   keep their lines.
 
+[0.11.0]: https://www.nuget.org/packages/d365fo-er-cli/0.11.0
 [0.10.1]: https://www.nuget.org/packages/d365fo-er-cli/0.10.1
 [0.10.0]: https://www.nuget.org/packages/d365fo-er-cli/0.10.0
 [0.9.0]: https://www.nuget.org/packages/d365fo-er-cli/0.9.0

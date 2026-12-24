@@ -1,7 +1,8 @@
 ---
 name: er-scaffolding
 description: "Create new ER configurations with d365fo-er scaffold (data models and model mappings from JSON specs, XML, JSON, Excel, PDF and text formats, import formats that read a file, mappings that write to tables, derived configurations). Covers the provider, the output folder, model and mapping specs, data sources, bindings and the import steps. Use when the user wants a new ER data model, model mapping or format, or a configuration derived from another one. To change an existing configuration, use er-modify."
-applies_when: "User intent mentions creating, generating or scaffolding an ER data model, model mapping, format, data source, binding, mapping spec or model spec, deriving an ER configuration, the ER configuration provider, or importing a new configuration or version into ER, reading an XML, JSON, Excel, CSV or text file into D365 (import format), filling in a PDF form, or writing to tables (to destination)."
+metadata:
+  applies_when: "User intent mentions creating, generating or scaffolding an ER data model, model mapping, format, data source, binding, mapping spec or model spec, deriving an ER configuration, the ER configuration provider, or importing a new configuration or version into ER, reading an XML, JSON, Excel, CSV or text file into D365 (import format), filling in a PDF form, or writing to tables (to destination)."
 ---
 
 # Creating ER configurations with `scaffold`

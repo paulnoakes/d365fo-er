@@ -1,7 +1,8 @@
 ---
 name: er-word-formats
 description: "Word formats in Electronic Reporting with the d365fo-er CLI: generating a Word format and its .docx template (scaffold format --type word), content controls and the custom XML part, the footer, print management (business document type tag), embedded fonts, sample values in templates, and exporting or replacing a template (template, --set). Use when the user works on an ER Word document layout or template."
-applies_when: "User intent mentions an ER Word format, a .docx or Word template in ER, content controls, a template that shows placeholders or sample values, embedded fonts, a large or slow Word format, the page footer of an ER document, print management for an ER format, or editing an ER template in Word."
+metadata:
+  applies_when: "User intent mentions an ER Word format, a .docx or Word template in ER, content controls, a template that shows placeholders or sample values, embedded fonts, a large or slow Word format, the page footer of an ER document, print management for an ER format, or editing an ER template in Word."
 ---
 
 # Word formats and templates

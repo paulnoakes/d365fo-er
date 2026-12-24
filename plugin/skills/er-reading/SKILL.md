@@ -1,7 +1,8 @@
 ---
 name: er-reading
 description: "Read, explain, review and check exported ER configurations with the d365fo-er CLI: info, decompile, validate, the configuration index (index, search, show) and find. Use when the user asks what an ER configuration contains, how a format or mapping is built, why it fails validation, where a field or data source is used, or which configuration depends on which."
-applies_when: "User intent mentions reading, explaining, reviewing, comparing, validating or searching ER configurations, an ER export XML file, the ER configuration tree, versions, parents, derived formats, or finding examples in Microsoft ER configurations."
+metadata:
+  applies_when: "User intent mentions reading, explaining, reviewing, comparing, validating or searching ER configurations, an ER export XML file, the ER configuration tree, versions, parents, derived formats, or finding examples in Microsoft ER configurations."
 ---
 
 # Reading and checking ER configurations

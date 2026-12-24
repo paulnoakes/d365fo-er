@@ -1,7 +1,8 @@
 ---
 name: er-modify
 description: "Change existing ER configurations with d365fo-er modify: add, remove or relabel fields, records and enum values in a data model; add, replace or remove data sources and bindings in a model mapping; add or remove elements of XML, text, Excel and Word formats, data sources (calculated fields, group-by, joins, user parameters), bindings, Enabled conditions and validation rules, the file name, and the Word or Excel template in a format; move a mapping or format to a new model version; move a derived configuration to a newer version of its base (rebase). The change is written as the next version, checked as validate does. Covers the change specs, the version number to import, dependents and error codes. Use when the user wants to change an ER data model, model mapping or format that already exists."
-applies_when: "User intent mentions changing, modifying, extending or fixing an existing ER data model, model mapping or format: adding or removing fields, records, enums, labels, data sources, bindings, XML elements, Word cells or Enabled conditions, binding a new field, putting an edited Word template back, moving a mapping or format to a new model version, rebasing a derived configuration on a new Microsoft or base version, or the version number of a changed configuration."
+metadata:
+  applies_when: "User intent mentions changing, modifying, extending or fixing an existing ER data model, model mapping or format: adding or removing fields, records, enums, labels, data sources, bindings, XML elements, Word cells or Enabled conditions, binding a new field, putting an edited Word template back, moving a mapping or format to a new model version, rebasing a derived configuration on a new Microsoft or base version, or the version number of a changed configuration."
 ---
 
 # Changing ER configurations: `modify`

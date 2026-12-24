@@ -5,7 +5,7 @@ description: "Electronic Reporting (ER) configuration skill for Dynamics 365 Fin
 
 # Electronic Reporting (ER) configurations — `d365fo-er` CLI
 
-This skill tells Claude how to work with **ER configurations** (the XML that the ER
+This skill tells you, the AI agent, how to work with **ER configurations** (the XML that the ER
 designer in D365 F&SCM exports and imports) through the `d365fo-er` command-line tool.
 
 > **Scope.** This skill covers ER *configuration files*: data models, model mappings,
@@ -35,7 +35,8 @@ session, not before every command.
 - If `d365fo-er` is not found, **stop** and ask the user to install it:
   `dotnet tool install --global d365fo-er-cli` (it needs the .NET 10 SDK). If a command
   in this skill is unknown to the installed CLI, ask the user to update it:
-  `dotnet tool update --global d365fo-er-cli`.
+  `dotnet tool update --global d365fo-er-cli`. If these skills came from `d365fo-er skills install`,
+  run that again after the update.
   Do not fall back to reading or writing ER XML by hand.
 - If the installed `d365fo-er` has no `doctor` command (`UNKNOWN_COMMAND`), it is an
   older version: run `d365fo-er version` and `d365fo doctor --output json` instead.
@@ -78,7 +79,7 @@ Every command prints one JSON envelope and sets the exit code:
 5. **Say what the CLI cannot do yet.** If the user asks for something that no command
    in `help` does, say so plainly, and suggest that a command for it is added to the
    CLI. Do not work around it with raw XML.
-6. **Import is the user's step.** Claude prepares and checks files; the user imports them
+6. **Import is the user's step.** You prepare and check files; the user imports them
    into an environment through the ER workspace.
 
 ## Commands
@@ -104,6 +105,7 @@ repository fails if this table and `d365fo-er help` disagree, so keep them in st
 | `d365fo-er show <id\|name> [--version <n>]` | Show one configuration from the index: versions, parent chain, children, and components with their data model and base resolved. |
 | `d365fo-er find <field\|element\|datasource\|formula\|function> [text] [--kind <kind>] [--in <id\|name>] [--limit <n>]` | Search inside the newest version of each indexed configuration: model fields, format elements, data sources, formulas, and formula functions with examples. |
 | `d365fo-er doctor` | Check the setup: this CLI, d365fo-cli (installed, its version, and `d365fo doctor`), and the configuration index. |
+| `d365fo-er skills install <folder> --for claude\|copilot\|codex\|all [--personal on\|off] [--dry-run on\|off] [--force on\|off]` | Write the skills of this version into a project, in the folder where Claude Code, GitHub Copilot or Codex looks for them. With --personal on (and no folder), into your user profile, for all projects. Files that were changed stay, unless you use --force on. |
 | `d365fo-er version` | Show the CLI version and license. |
 | `d365fo-er help` | Show this list of commands. |
 <!-- commands:end -->

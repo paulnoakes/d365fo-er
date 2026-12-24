@@ -1,7 +1,8 @@
 ---
 name: er-flatten
 description: "Simplify a deep or derived ER configuration hierarchy with d365fo-er scaffold flatten: copy a data model, one model mapping and its formats into new configurations that keep only what the formats use, with labels and without embedded fonts. Use when an ER format is derived several levels deep, is slow at the first run, carries a large model or a mapping file with many mappings, or must stop following Microsoft updates."
-applies_when: "User intent mentions flattening, simplifying or rebasing an ER hierarchy, a derived ER format or model, removing unused model fields or mappings, an ER format that is slow the first time, a large ER configuration file, or new configurations under another provider."
+metadata:
+  applies_when: "User intent mentions flattening, simplifying or rebasing an ER hierarchy, a derived ER format or model, removing unused model fields or mappings, an ER format that is slow the first time, a large ER configuration file, or new configurations under another provider."
 ---
 
 # Flattening an ER hierarchy: `scaffold flatten`

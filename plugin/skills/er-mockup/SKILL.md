@@ -1,7 +1,8 @@
 ---
 name: er-mockup
 description: "Make an Electronic Reporting document from a mockup: read a PDF of the wanted document with d365fo-er mockup, write a layout file, generate the data model, model mapping and Word format with the same look (scaffold format --type word --layout), and compare the result with the mockup. Covers the steps, the layout file (page, header, footer, tables, repeating rows, fields, formulas, pictures, bar codes and QR codes, another header on the first page, a list inside a list) and its error codes. Use when the user gives a mockup, sample, old report or PDF and wants an ER format that looks like it, or wants to change the layout of such a format."
-applies_when: "User intent mentions a mockup, sample document, example PDF or existing report to recreate as an ER format, a pixel-exact or branded ER document layout, a logo or fixed page header and footer in an ER Word format, or a layout file for scaffold format."
+metadata:
+  applies_when: "User intent mentions a mockup, sample document, example PDF or existing report to recreate as an ER format, a pixel-exact or branded ER document layout, a logo or fixed page header and footer in an ER Word format, or a layout file for scaffold format."
 ---
 
 # From a mockup to an ER format

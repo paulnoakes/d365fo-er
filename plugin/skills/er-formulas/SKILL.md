@@ -1,7 +1,8 @@
 ---
 name: er-formulas
 description: "ER formulas with the d365fo-er CLI: how ER stores a formula (text and typed tree), compiling a formula (formula compile), checking the formulas of a configuration (formula check), adapters, and labels in formulas. Use when the user writes, debugs or reviews an ER formula or expression, or formula check reports DIFFERENT."
-applies_when: "User intent mentions an ER formula, ER expression, calculated field, binding expression, ER function (IF, FORMAT, FIRSTORNULL, WHERE ...), ExpressionAsString, an expression tree, a formula check difference, or a label in a formula."
+metadata:
+  applies_when: "User intent mentions an ER formula, ER expression, calculated field, binding expression, ER function (IF, FORMAT, FIRSTORNULL, WHERE ...), ExpressionAsString, an expression tree, a formula check difference, or a label in a formula."
 ---
 
 # ER formulas

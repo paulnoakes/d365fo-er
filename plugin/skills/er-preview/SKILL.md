@@ -1,7 +1,8 @@
 ---
 name: er-preview
 description: "Test an Electronic Reporting format without D365 with d365fo-er preview: evaluate its bindings over made-up or given test data and write the output file (Word document, Excel workbook, PDF, XML, JSON or text). Covers the test data file, what the result reports (issues, empty lists, controls not written) and where it can differ from ER. Use when the user wants to see, try or check the output or layout of an ER format, Word template or Excel template before importing it, or to test a format's formulas with values."
-applies_when: "User intent mentions a preview, test output, sample output, test data or trial run of an ER format, checking an ER Word or Excel layout or template without D365, or what a format writes for given values."
+metadata:
+  applies_when: "User intent mentions a preview, test output, sample output, test data or trial run of an ER format, checking an ER Word or Excel layout or template without D365, or what a format writes for given values."
 ---
 
 # Test output of a format: `preview`
@@ -86,7 +87,7 @@ Error codes: `NOT_A_FORMAT`, `NO_FORMAT_MAPPING`, `NOT_SUPPORTED`, `NO_TEMPLATE`
 ## Limits: say these to the user
 
 - **It is not the ER engine.** It follows Microsoft's documentation of the functions; where
-  that is silent, it makes a choice (listed in `docs/er-xml/preview.md` of the repository).
+  that is silent, it makes a choice.
   A good preview does not replace a test in D365.
 - Import formats are refused. Validation rules are not run.
 - PDF: the program that shows a form draws its texts, so fonts can differ from ER's file. The
